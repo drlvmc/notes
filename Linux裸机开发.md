@@ -27,3 +27,5 @@ boot ROM 设备通电后执行的**第一段程序**，它负责初始化最底�
 **按 Boot Data 搬运镜像到 DDR**：DDR 可用后读 Boot Data，取 Start（拷贝到 DDR 的目标地址）、Length（总字节数）、Plugin 标志，把镜像从存储设备搬到 DDR 的 Start，搬 Length 字节。
 **跳转 Entry 执行 bin**：搬运完成后跳到 IVT 的 Entry 执行，即搬进 DDR 的 bin 文件（通常 U-Boot）。BootROM 任务结束，控制权交给 U-Boot。
 
+### 烧录镜像
+
